@@ -9,5 +9,35 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-141143-CAB8-SymmetricNoisyQutritCorrelationExclusion",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "115ec2dc23cb3e367a2911131d534edd0e9441077eacdc2ffd8da4c9c9e908a3",
+      "source": {
+        "revision": "8446bbe56006ded57be6f5969e63cd5f965eaab6",
+        "path": "README.md",
+        "sha256": "b282094a3f018eb09672bb6f19d44a0ae0b9a3ea014ecda175fe4fca22de801b",
+        "authors": [
+          "Sumit Rout",
+          "Some Sankar Bhattacharya",
+          "Paweł Horodecki"
+        ],
+        "locator": "Section IV.B.2, positive-visibility exclusion, PDF page 29",
+        "prior_credit": "Rout, Bhattacharya and Horodecki defined the symmetric task and posed the continuum question in their second arXiv version."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real pair of state and measurement visibilities p and u, with $0 < p \\le 1$ and $0 < u \\le 1$, no column-stochastic real five-by-three matrix S and normalized nonnegative real three-by-three joint law Λ satisfy $P(p,u)=S \\Lambda S^{\\mathsf T}$, where P(p,u) is the literal Table VII distribution.",
+          "title": "Symmetric noisy qutrit correlation exclusion",
+          "value": "Gives the exact scope of the proposed noise robustness statement and checks it against a rational case on the reported grid."
+        },
+        "zh": {
+          "statement": "对任意满足 $0 < p \\le 1$ 与 $0 < u \\le 1$ 的实数态可见度 p 与测量可见度 u，不存在实五乘三列随机矩阵 S 和归一化的非负实三乘三联合分布 Λ，使表 VII 所列分布满足 $P(p,u)=S \\Lambda S^{\\mathsf T}$。",
+          "title": "对称含噪三能级相关性的排除命题",
+          "value": "精确界定所提出的抗噪命题，并用原文网格中的有理参数检验该命题。"
+        }
+      }
+    }
+  }
 }
