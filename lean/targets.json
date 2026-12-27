@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "115ec2dc23cb3e367a2911131d534edd0e9441077eacdc2ffd8da4c9c9e908a3",
-      "source": {
-        "revision": "8446bbe56006ded57be6f5969e63cd5f965eaab6",
-        "path": "README.md",
-        "sha256": "b282094a3f018eb09672bb6f19d44a0ae0b9a3ea014ecda175fe4fca22de801b",
-        "authors": [
-          "Sumit Rout",
-          "Some Sankar Bhattacharya",
-          "Paweł Horodecki"
-        ],
-        "locator": "Section IV.B.2, positive-visibility exclusion, PDF page 29",
-        "prior_credit": "Rout, Bhattacharya and Horodecki defined the symmetric task and posed the continuum question in their second arXiv version."
-      },
       "reading": {
         "en": {
           "statement": "For every real pair of state and measurement visibilities p and u, with $0 < p \\le 1$ and $0 < u \\le 1$, no column-stochastic real five-by-three matrix S and normalized nonnegative real three-by-three joint law Λ satisfy $P(p,u)=S \\Lambda S^{\\mathsf T}$, where P(p,u) is the literal Table VII distribution.",
@@ -37,7 +23,45 @@
           "title": "对称含噪三能级相关性的排除命题",
           "value": "精确界定所提出的抗噪命题，并用原文网格中的有理参数检验该命题。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The upper boundary at unit visibility is included. Zero in either visibility is outside the exclusion. The grid witness lies at unit state visibility and measurement visibility one fifth.",
+        "correspondence": {
+          "conclusion": "At each allowed visibility pair there is no ordered three-label joint law and common stochastic map giving every entry of Table VII.",
+          "correspondence": "A shared state and a common projective measurement provide the ordered latent law by the diagonal entries in the common basis. A nonnegative normalized latent law gives a diagonal two-qutrit state and the common map realizes identical effects.",
+          "definitions": "Table VII is spelled out across all twenty-five cells. The joint law is normalized and entrywise nonnegative, and the one output map is column-stochastic.",
+          "hypotheses": "The state visibility and measurement visibility are real, strictly positive, and at most one. The same five-output map is used at both qutrit sites.",
+          "reviewer": "site-review-EiaRtJvsLlqWdQLbD5Ed1R9DCV260N21I8kd9CE-s0o",
+          "scope": "The fourth original open question in the original common single-PVM model, with its mathematical positive visibility quantifiers.",
+          "source_statement": "The positive-visibility exclusion in Section IV.B.2 and the fourth question of Section VI."
+        },
+        "dependencies": "Definition 1, Theorem 1 and Appendix A, Table VII and the classical pushforward in Equations 39 through 41. The accepted source file contains the finite model.",
+        "domains": "Real visibilities and finite real matrices on three latent labels and five observed labels.",
+        "evidence": {
+          "audit_sha256": "bfcae5a2efa84cffa32119b1ef7fe88c2a41f4bfe4a7deac23258cb0fe536570",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2ad4fb77968c39e2fbd339c64a92b6b58e6530d0cd7d40febe64c966b57b9345"
+        },
+        "nonvacuity": "The positive parameter range contains the rational grid witness. Explicit normalized latent probabilities and a stochastic output map satisfy the model.",
+        "preparer": "site-publication-8446bbe56006ded57be6f5969e63cd5f965eaab6",
+        "reviewer": "site-review-EiaRtJvsLlqWdQLbD5Ed1R9DCV260N21I8kd9CE-s0o",
+        "source_sha256": "b282094a3f018eb09672bb6f19d44a0ae0b9a3ea014ecda175fe4fca22de801b",
+        "target_digest": "115ec2dc23cb3e367a2911131d534edd0e9441077eacdc2ffd8da4c9c9e908a3"
+      },
+      "source": {
+        "authors": [
+          "Sumit Rout",
+          "Some Sankar Bhattacharya",
+          "Paweł Horodecki"
+        ],
+        "locator": "Section IV.B.2, positive-visibility exclusion, PDF page 29",
+        "path": "README.md",
+        "prior_credit": "Rout, Bhattacharya and Horodecki defined the symmetric task and posed the continuum question in their second arXiv version.",
+        "revision": "8446bbe56006ded57be6f5969e63cd5f965eaab6",
+        "sha256": "b282094a3f018eb09672bb6f19d44a0ae0b9a3ea014ecda175fe4fca22de801b"
+      },
+      "state": "ready",
+      "target_digest": "115ec2dc23cb3e367a2911131d534edd0e9441077eacdc2ffd8da4c9c9e908a3"
     }
   }
 }

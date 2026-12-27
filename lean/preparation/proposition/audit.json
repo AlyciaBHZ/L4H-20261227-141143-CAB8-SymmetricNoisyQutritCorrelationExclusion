@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "One, at the included state-visibility boundary, is essential to the exhibited example. The other parameter is strictly between zero and one.",
+      "clause": "identical-local-measurement",
+      "conclusion": "Section VI asks for exclusion throughout that positive domain. The same rational realization at state visibility one and measurement visibility one fifth is within scope and refutes the universal statement.",
+      "definitions": "The same ordered finite matrix expression and all twenty-five entries of Table VII are used, with no symmetry assumption imposed on the latent law.",
+      "dependencies": "The target extends the parameter set of the finite question but has the same stochastic model and table. The finite counterexample transfers to the universal statement.",
+      "hypotheses": "Both strict lower bounds and both weak upper bounds are present. Neither zero-visibility edge is included in the mathematical exclusion.",
+      "nonvacuity": "There are admissible positive parameters and admissible classical models. The verified example simultaneously gives one instance of each and equality of the prescribed table.",
+      "quantifiers": "The target universally quantifies independent real state and measurement visibilities in the positive closed-at-one square, and excludes existence of a common stochastic map and latent law.",
+      "scope_and_credit": "PDF page 29 calls the numerical conclusion evidence and PDF page 35 formulates the unresolved question. Keep that source status separate from the later exact refutation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2ad4fb77968c39e2fbd339c64a92b6b58e6530d0cd7d40febe64c966b57b9345",
+  "repository": "lean4human/L4H-20261227-141143-CAB8-SymmetricNoisyQutritCorrelationExclusion",
+  "reviewer_operation": "site-review-EiaRtJvsLlqWdQLbD5Ed1R9DCV260N21I8kd9CE-s0o",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The target universally quantifies independent real state and measurement visibilities in the positive closed-at-one square, and excludes existence of a common stochastic map and latent law. The same ordered finite matrix expression and all twenty-five entries of Table VII are used, with no symmetry assumption imposed on the latent law. Both strict lower bounds and both weak upper bounds are present. Neither zero-visibility edge is included in the mathematical exclusion. Section VI asks for exclusion throughout that positive domain. The same rational realization at state visibility one and measurement visibility one fifth is within scope and refutes the universal statement. One, at the included state-visibility boundary, is essential to the exhibited example. The other parameter is strictly between zero and one. There are admissible positive parameters and admissible classical models. The verified example simultaneously gives one instance of each and equality of the prescribed table. The target extends the parameter set of the finite question but has the same stochastic model and table. The finite counterexample transfers to the universal statement. PDF page 29 calls the numerical conclusion evidence and PDF page 35 formulates the unresolved question. Keep that source status separate from the later exact refutation.",
+  "source_digest": "b282094a3f018eb09672bb6f19d44a0ae0b9a3ea014ecda175fe4fca22de801b",
+  "target_id": "proposition"
+}
